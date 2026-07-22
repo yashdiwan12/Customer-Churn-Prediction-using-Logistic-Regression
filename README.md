@@ -79,7 +79,7 @@ The model reached roughly 80% accuracy, but recall on the churn class stayed mod
 4. **Run the Notebook**:
    Open and execute the Jupyter notebook:
    ```bash
-   jupyter notebook "Assignment-2 (1).ipynb"
+   jupyter notebook "Assignment-2.ipynb"
    ```
 
 ---
